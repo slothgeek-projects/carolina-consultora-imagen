@@ -47,7 +47,7 @@ export type LegalDoc = {
    TODO cliente: actualizarla cuando el abogado devuelva la versión revisada. */
 export const LEGAL_UPDATED = "17 de agosto de 2026";
 
-export const CONTACT_EMAIL = "carolina@pielpantera.com";
+export const CONTACT_EMAIL = "csalazar@carolinaimagen.com";
 
 export const terminos: LegalDoc = {
   slug: "terminos",

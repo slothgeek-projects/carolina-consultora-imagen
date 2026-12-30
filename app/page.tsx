@@ -28,6 +28,7 @@ import { InstagramIcon } from "./components/custom-icons";
 import { WHATSAPP_URL } from "@/lib/seo";
 
 const AGENDA_URL = "/agendar";
+const CONTACT_EMAIL = "csalazar@carolinaimagen.com";
 
 /* lucide-react ya no incluye íconos de marca, así que WhatsApp e Instagram
    siguen siendo SVG propios. El de Instagram vive en custom-icons porque la
@@ -854,6 +855,7 @@ export default function Home() {
                   { label: "Testimonios", href: "#testimonios" },
                   { label: "Preguntas frecuentes", href: "#faq" },
                   { label: "WhatsApp directo", href: WHATSAPP_URL, external: true },
+                  { label: "Correo electrónico", href: `mailto:${CONTACT_EMAIL}`, external: true },
                 ],
               },
             ].map((col) => (
