@@ -24,7 +24,7 @@ import {
   Video,
 } from "lucide-react";
 
-import { InstagramIcon } from "./components/custom-icons";
+import { InstagramIcon, FacebookIcon } from "./components/custom-icons";
 import { WHATSAPP_URL } from "@/lib/seo";
 
 const AGENDA_URL = "/agendar";
@@ -820,6 +820,9 @@ export default function Home() {
               </p>
               {/* -ml-3 compensa el padding táctil para que los iconos sigan alineados */}
               <div className="flex items-center gap-1 -ml-3">
+                <a href="https://www.facebook.com/carolinaimagencr" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Piel Pantera" className="w-11 h-11 inline-flex items-center justify-center text-white/60 hover:text-white transition-colors duration-200">
+                  <FacebookIcon className="w-[18px] h-[18px]" />
+                </a>
                 <a href="https://www.instagram.com/carolinaimagencr" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Piel Pantera" className="w-11 h-11 inline-flex items-center justify-center text-white/60 hover:text-white transition-colors duration-200">
                   <InstagramIcon className="w-[18px] h-[18px]" />
                 </a>
@@ -855,7 +858,7 @@ export default function Home() {
                   { label: "Testimonios", href: "#testimonios" },
                   { label: "Preguntas frecuentes", href: "#faq" },
                   { label: "WhatsApp directo", href: WHATSAPP_URL, external: true },
-                  { label: "Correo electrónico", href: `mailto:${CONTACT_EMAIL}`, external: true },
+                  { label: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}`, external: true },
                 ],
               },
             ].map((col) => (
