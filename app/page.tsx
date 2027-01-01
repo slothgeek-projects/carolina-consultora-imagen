@@ -881,7 +881,7 @@ export default function Home() {
 
           <div className="pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
             <p className="font-body font-light text-xs text-white/50 order-2 md:order-1">
-              © 2026 Carolina Salazar · Consultora de Imagen Estratégica.
+              © 2027 Carolina Salazar · Consultora de Imagen Estratégica.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1 order-1 md:order-2">
               {[
